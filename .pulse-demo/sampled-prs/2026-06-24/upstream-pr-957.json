@@ -1,0 +1,92 @@
+{
+  "author": {
+    "id": "U_kgDOCfba9g",
+    "is_bot": false,
+    "login": "george-ghawali",
+    "name": ""
+  },
+  "baseRefName": "release/2.6.0",
+  "body": "# RSYSLOG Server Modules for Nutanix Prism Central\r\n\r\nAdds Ansible modules for managing RSYSLOG servers on Nutanix clusters using Prism Central v4 APIs.\r\n\r\n## New Modules\r\n\r\n| Module | Description |\r\n|--------|-------------|\r\n| `ntnx_rsyslog_servers_v2` | Create, update, delete RSYSLOG servers (UDP/TCP/RELP, IPv4/IPv6, per-module log levels) |\r\n| `ntnx_rsyslog_servers_info_v2` | Fetch RSYSLOG server by ext_id or list all servers for a cluster |\r\n\r\n## Features\r\n\r\n- **RSYSLOG Servers**: Create/update/delete with `server_name`, `ip_address` (IPv4/IPv6), `port`, `network_protocol` (UDP, TCP, RELP)\r\n- **Per-module logging**: Configure `log_severity_level` (EMERGENCY, ALERT, CRITICAL, ERROR, WARNING, NOTICE, INFO, DEBUG) and `should_log_monitor_files` per module (PRISM, CASSANDRA, GENESIS, FLOW, ACROPOLIS, LCM, etc.)\r\n- **Check mode and idempotency**: Full check-mode support with field-level diff comparison on update\r\n- **Cluster-nested**: All operations scoped by `cluster_ext_id`\r\n\r\n## Examples\r\n\r\n- `examples/cluster_management_v2/rsyslog_servers_v2.yml`\r\n\r\n## Integration Tests\r\n\r\n- `tests/integration/targets/ntnx_rsyslog_servers_v2/` \u2014 full CRUD + negative tests (missing required fields, duplicate names, wrong ext_id, idempotency)\r\n",
+  "createdAt": "2026-04-20T13:11:48Z",
+  "files": [
+    {
+      "additions": 94,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "examples/cluster_management_v2/rsyslog_servers_v2.yml"
+    },
+    {
+      "additions": 2,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "meta/runtime.yml"
+    },
+    {
+      "additions": 23,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/clusters_mgmt/helpers.py"
+    },
+    {
+      "additions": 598,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_rsyslog_server_v2.py"
+    },
+    {
+      "additions": 219,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_rsyslog_servers_info_v2.py"
+    },
+    {
+      "additions": 1,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_rsyslog_servers_v2/aliases"
+    },
+    {
+      "additions": 2,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_rsyslog_servers_v2/meta/main.yml"
+    },
+    {
+      "additions": 14,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_rsyslog_servers_v2/tasks/main.yml"
+    },
+    {
+      "additions": 636,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_rsyslog_servers_v2/tasks/rsyslog_servers.yml"
+    }
+  ],
+  "headRefName": "feat/rsyslog-servers-2.6.0",
+  "labels": [
+    {
+      "color": "ededed",
+      "description": "",
+      "id": "LA_kwDOGLgQ4M7ffoTh",
+      "name": "\ud83d\udc0d python"
+    },
+    {
+      "color": "781b5a",
+      "description": "",
+      "id": "LA_kwDOGLgQ4M8AAAACRcuakQ",
+      "name": "v2.6.0"
+    },
+    {
+      "color": "FF0000",
+      "description": "",
+      "id": "LA_kwDOGLgQ4M8AAAAClkjjOQ",
+      "name": "Blocked"
+    }
+  ],
+  "number": 957,
+  "title": "Rsyslog Servers Dev, Tests and Examples with Documentation V4 module",
+  "updatedAt": "2026-06-23T08:56:15Z",
+  "url": "https://github.com/nutanix/nutanix.ansible/pull/957"
+}
