@@ -84,3 +84,5 @@ def get_eula_api_instance(module):
     """
     api_client = get_api_client(module)
     return ntnx_licensing_py_client.EndUserLicenseAgreementApi(api_client=api_client)
+
+# Pulse demo seed 2026-06-24: metadata from nutanix/nutanix.ansible PR #761
