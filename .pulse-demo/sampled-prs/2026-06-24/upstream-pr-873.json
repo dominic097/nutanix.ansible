@@ -1,0 +1,38 @@
+{
+  "author": {
+    "id": "U_kgDOCIb_bA",
+    "is_bot": false,
+    "login": "abhinavbansal29",
+    "name": "Abhinav Bansal"
+  },
+  "baseRefName": "release/2.3.0",
+  "body": "",
+  "createdAt": "2025-12-11T17:23:38Z",
+  "files": [
+    {
+      "additions": 12,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_vms_v2.py"
+    }
+  ],
+  "headRefName": "bug/issue#872-2.3.0",
+  "labels": [
+    {
+      "color": "ededed",
+      "description": "",
+      "id": "LA_kwDOGLgQ4M7ffoTh",
+      "name": "\ud83d\udc0d python"
+    },
+    {
+      "color": "b7a695",
+      "description": "Not planned as of now.",
+      "id": "LA_kwDOGLgQ4M8AAAACKKIreA",
+      "name": "backlog"
+    }
+  ],
+  "number": 873,
+  "title": "Adding fix for removing cpu_model details if is_apc_enabled is passed as false 2.3.0",
+  "updatedAt": "2026-05-20T06:59:28Z",
+  "url": "https://github.com/nutanix/nutanix.ansible/pull/873"
+}
