@@ -1,0 +1,104 @@
+{
+  "author": {
+    "id": "U_kgDOCIb_bA",
+    "is_bot": false,
+    "login": "abhinavbansal29",
+    "name": "Abhinav Bansal"
+  },
+  "baseRefName": "release/2.6.0",
+  "body": "## Summary\n- Added `ntnx_image_rate_limit_policy_v2` module for CRUD operations on image rate limit policies\n- Added `ntnx_image_rate_limit_policies_info_v2` module for get/list operations\n- Updated API client, helpers, and constants for ImageRateLimitPoliciesApi support\n- Added integration tests with check_mode, idempotency, and negative scenarios\n- Added examples playbook\n\n## Test plan\n- [x] Integration tests pass (all assertions pass, 0 failures)\n- [x] Examples playbook runs successfully against PC\n- [x] black, isort, flake8 checks pass\n- [x] ansible-lint passes on modules\n- [x] Check mode works for create, update, and delete\n- [x] Idempotency verified for update operations\n- [x] Negative scenarios tested (non-existent policy)\n\nMade with [Cursor](https://cursor.com)",
+  "createdAt": "2026-05-20T07:53:21Z",
+  "files": [
+    {
+      "additions": 86,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "examples/image_rate_limit_policies_v2/image_rate_limit_policies_v2.yml"
+    },
+    {
+      "additions": 2,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "meta/runtime.yml"
+    },
+    {
+      "additions": 1,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/constants.py"
+    },
+    {
+      "additions": 12,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/vmm/api_client.py"
+    },
+    {
+      "additions": 20,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/vmm/helpers.py"
+    },
+    {
+      "additions": 222,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_image_rate_limit_policies_info_v2.py"
+    },
+    {
+      "additions": 443,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_image_rate_limit_policy_v2.py"
+    },
+    {
+      "additions": 1,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_image_rate_limit_policy_v2/aliases"
+    },
+    {
+      "additions": 3,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_image_rate_limit_policy_v2/meta/main.yml"
+    },
+    {
+      "additions": 14,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_image_rate_limit_policy_v2/tasks/main.yml"
+    },
+    {
+      "additions": 615,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_image_rate_limit_policy_v2/tasks/rate_limit_policy_operations.yml"
+    }
+  ],
+  "headRefName": "task/code-gen-r-fce804a5789f-virtual_machine_management-RateLimitPolicy",
+  "labels": [
+    {
+      "color": "ededed",
+      "description": "",
+      "id": "LA_kwDOGLgQ4M7ffoTh",
+      "name": "\ud83d\udc0d python"
+    },
+    {
+      "color": "781b5a",
+      "description": "",
+      "id": "LA_kwDOGLgQ4M8AAAACRcuakQ",
+      "name": "v2.6.0"
+    },
+    {
+      "color": "8b5b2b",
+      "description": "",
+      "id": "LA_kwDOGLgQ4M8AAAACj9M14Q",
+      "name": "Pending_Review"
+    }
+  ],
+  "number": 989,
+  "title": "code-gen(virtual_machine_management/RateLimitPolicy): ansible v2",
+  "updatedAt": "2026-06-03T12:58:30Z",
+  "url": "https://github.com/nutanix/nutanix.ansible/pull/989"
+}
