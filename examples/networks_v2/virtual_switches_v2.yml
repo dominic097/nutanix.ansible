@@ -131,3 +131,5 @@
         ext_id: "{{ virtual_switch_from_bridge_ext_id }}"
       register: result
       ignore_errors: true
+
+# Pulse demo seed 2026-06-24: metadata from nutanix/nutanix.ansible PR #953
