@@ -1,0 +1,494 @@
+{
+  "author": {
+    "id": "U_kgDOCIb_bA",
+    "is_bot": false,
+    "login": "abhinavbansal29",
+    "name": "Abhinav Bansal"
+  },
+  "baseRefName": "main",
+  "body": "",
+  "createdAt": "2026-04-15T15:09:30Z",
+  "files": [
+    {
+      "additions": 18,
+      "changeType": "MODIFIED",
+      "deletions": 5,
+      "path": "examples/networks_v2/virtual_switches_v2.yml"
+    },
+    {
+      "additions": 85,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "examples/projects_v2/projects.yml"
+    },
+    {
+      "additions": 87,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "examples/resource_groups_v2/resource_groups.yml"
+    },
+    {
+      "additions": 39,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "examples/vmm_v2/unattend_xml_content.xml"
+    },
+    {
+      "additions": 137,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "examples/vmm_v2/vm_anti_affinity_policies_v2.yml"
+    },
+    {
+      "additions": 144,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "examples/vmm_v2/vm_guest_customization_profiles_v2.yml"
+    },
+    {
+      "additions": 107,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "examples/vmm_v2/vm_host_affinity_policies_v2.yml"
+    },
+    {
+      "additions": 48,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "examples/vmm_v2/vms_clone_v2.yml"
+    },
+    {
+      "additions": 21,
+      "changeType": "MODIFIED",
+      "deletions": 3,
+      "path": "examples/vmm_v2/vms_stage_guest_customization_v2.yml"
+    },
+    {
+      "additions": 51,
+      "changeType": "MODIFIED",
+      "deletions": 4,
+      "path": "examples/vmm_v2/vms_templates_v2.yml"
+    },
+    {
+      "additions": 25,
+      "changeType": "MODIFIED",
+      "deletions": 15,
+      "path": "examples/vmm_v2/vms_v2.yml"
+    },
+    {
+      "additions": 12,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "meta/runtime.yml"
+    },
+    {
+      "additions": 0,
+      "changeType": "MODIFIED",
+      "deletions": 1,
+      "path": "plugins/inventory/ntnx_prism_vm_inventory_v2.py"
+    },
+    {
+      "additions": 5,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/constants.py"
+    },
+    {
+      "additions": 109,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/multidomain/api_client.py"
+    },
+    {
+      "additions": 48,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/multidomain/helpers.py"
+    },
+    {
+      "additions": 21,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/prism/helpers.py"
+    },
+    {
+      "additions": 28,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/utils.py"
+    },
+    {
+      "additions": 34,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/vmm/api_client.py"
+    },
+    {
+      "additions": 60,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/vmm/helpers.py"
+    },
+    {
+      "additions": 632,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/vmm/spec/vm_guest_customization_profiles.py"
+    },
+    {
+      "additions": 11,
+      "changeType": "MODIFIED",
+      "deletions": 38,
+      "path": "plugins/modules/ntnx_categories_info_v2.py"
+    },
+    {
+      "additions": 11,
+      "changeType": "MODIFIED",
+      "deletions": 37,
+      "path": "plugins/modules/ntnx_categories_v2.py"
+    },
+    {
+      "additions": 433,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_project_v2.py"
+    },
+    {
+      "additions": 252,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_projects_info_v2.py"
+    },
+    {
+      "additions": 480,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_resource_group_v2.py"
+    },
+    {
+      "additions": 276,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_resource_groups_info_v2.py"
+    },
+    {
+      "additions": 30,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_saml_identity_providers_v2.py"
+    },
+    {
+      "additions": 93,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_security_rules_v2.py"
+    },
+    {
+      "additions": 474,
+      "changeType": "MODIFIED",
+      "deletions": 3,
+      "path": "plugins/modules/ntnx_templates_deploy_v2.py"
+    },
+    {
+      "additions": 6,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_user_groups_v2.py"
+    },
+    {
+      "additions": 52,
+      "changeType": "MODIFIED",
+      "deletions": 2,
+      "path": "plugins/modules/ntnx_virtual_switch_v2.py"
+    },
+    {
+      "additions": 237,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_vm_anti_affinity_policies_info_v2.py"
+    },
+    {
+      "additions": 284,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_vm_anti_affinity_policy_compliance_info_v2.py"
+    },
+    {
+      "additions": 442,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_vm_anti_affinity_policy_v2.py"
+    },
+    {
+      "additions": 737,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_vm_guest_customization_profile_v2.py"
+    },
+    {
+      "additions": 258,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_vm_guest_customization_profiles_info_v2.py"
+    },
+    {
+      "additions": 219,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_vm_host_affinity_policies_info_v2.py"
+    },
+    {
+      "additions": 231,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_vm_host_affinity_policy_re_enforce_v2.py"
+    },
+    {
+      "additions": 454,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_vm_host_affinity_policy_v2.py"
+    },
+    {
+      "additions": 476,
+      "changeType": "MODIFIED",
+      "deletions": 2,
+      "path": "plugins/modules/ntnx_vms_clone_v2.py"
+    },
+    {
+      "additions": 8,
+      "changeType": "MODIFIED",
+      "deletions": 10,
+      "path": "plugins/modules/ntnx_vms_disks_v2.py"
+    },
+    {
+      "additions": 23,
+      "changeType": "MODIFIED",
+      "deletions": 2,
+      "path": "plugins/modules/ntnx_vms_stage_guest_customization_v2.py"
+    },
+    {
+      "additions": 43,
+      "changeType": "MODIFIED",
+      "deletions": 2,
+      "path": "plugins/modules/ntnx_vms_v2.py"
+    },
+    {
+      "additions": 1,
+      "changeType": "MODIFIED",
+      "deletions": 1,
+      "path": "tests/integration/targets/ntnx_entity_groups_v2/tasks/entity_groups.yml"
+    },
+    {
+      "additions": 1,
+      "changeType": "MODIFIED",
+      "deletions": 1,
+      "path": "tests/integration/targets/ntnx_pbrs_v2/vars/main.yml"
+    },
+    {
+      "additions": 1,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_projects_v2/aliases"
+    },
+    {
+      "additions": 2,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_projects_v2/meta/main.yml"
+    },
+    {
+      "additions": 429,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_projects_v2/tasks/all_operations.yml"
+    },
+    {
+      "additions": 14,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_projects_v2/tasks/main.yml"
+    },
+    {
+      "additions": 19,
+      "changeType": "MODIFIED",
+      "deletions": 1,
+      "path": "tests/integration/targets/ntnx_protection_policies_v2/tasks/protection_policies.yml"
+    },
+    {
+      "additions": 128,
+      "changeType": "MODIFIED",
+      "deletions": 77,
+      "path": "tests/integration/targets/ntnx_recovery_points_v2/tasks/recovery_points.yml"
+    },
+    {
+      "additions": 1,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_resource_groups_v2/aliases"
+    },
+    {
+      "additions": 2,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_resource_groups_v2/meta/main.yml"
+    },
+    {
+      "additions": 514,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_resource_groups_v2/tasks/all_operations.yml"
+    },
+    {
+      "additions": 14,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_resource_groups_v2/tasks/main.yml"
+    },
+    {
+      "additions": 3,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_saml_identity_providers_v2/tasks/all_operation.yml"
+    },
+    {
+      "additions": 11,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_saml_identity_providers_v2/tasks/cleanup_sp_keypair.yml"
+    },
+    {
+      "additions": 5,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_saml_identity_providers_v2/tasks/main.yml"
+    },
+    {
+      "additions": 34,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_saml_identity_providers_v2/tasks/setup_sp_keypair.yml"
+    },
+    {
+      "additions": 1,
+      "changeType": "MODIFIED",
+      "deletions": 1,
+      "path": "tests/integration/targets/ntnx_stigs_info_v2/tasks/stigs_info.yml"
+    },
+    {
+      "additions": 0,
+      "changeType": "MODIFIED",
+      "deletions": 1,
+      "path": "tests/integration/targets/ntnx_users_v2/tasks/users_operations.yml"
+    },
+    {
+      "additions": 240,
+      "changeType": "MODIFIED",
+      "deletions": 53,
+      "path": "tests/integration/targets/ntnx_virtual_switches_v2/tasks/virtual_switches.yml"
+    },
+    {
+      "additions": 1,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_anti_affinity_policy_v2/aliases"
+    },
+    {
+      "additions": 2,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_anti_affinity_policy_v2/meta/main.yml"
+    },
+    {
+      "additions": 14,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_anti_affinity_policy_v2/tasks/main.yml"
+    },
+    {
+      "additions": 1031,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_anti_affinity_policy_v2/tasks/vm_anti_affinity_policy_operations.yml"
+    },
+    {
+      "additions": 1,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_guest_customization_profiles_v2/aliases"
+    },
+    {
+      "additions": 3,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_guest_customization_profiles_v2/meta/main.yml"
+    },
+    {
+      "additions": 14,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_guest_customization_profiles_v2/tasks/main.yml"
+    },
+    {
+      "additions": 1777,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_guest_customization_profiles_v2/tasks/vm_guest_customization_profiles.yml"
+    },
+    {
+      "additions": 38,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_guest_customization_profiles_v2/vars/unattend_xml_content.xml"
+    },
+    {
+      "additions": 1,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_host_affinity_policy_v2/aliases"
+    },
+    {
+      "additions": 2,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_host_affinity_policy_v2/meta/main.yml"
+    },
+    {
+      "additions": 14,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_host_affinity_policy_v2/tasks/main.yml"
+    },
+    {
+      "additions": 1194,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_host_affinity_policy_v2/tasks/vm_host_affinity_policy_operations.yml"
+    },
+    {
+      "additions": 12,
+      "changeType": "MODIFIED",
+      "deletions": 26,
+      "path": "tests/integration/targets/ntnx_vms_disks_v2/tasks/disks_operations.yml"
+    }
+  ],
+  "headRefName": "release/2.6.0",
+  "labels": [
+    {
+      "color": "ededed",
+      "description": "",
+      "id": "LA_kwDOGLgQ4M7ffoTh",
+      "name": "\ud83d\udc0d python"
+    },
+    {
+      "color": "781b5a",
+      "description": "",
+      "id": "LA_kwDOGLgQ4M8AAAACRcuakQ",
+      "name": "v2.6.0"
+    }
+  ],
+  "number": 953,
+  "title": "Release 2.6.0",
+  "updatedAt": "2026-06-23T05:42:43Z",
+  "url": "https://github.com/nutanix/nutanix.ansible/pull/953"
+}
