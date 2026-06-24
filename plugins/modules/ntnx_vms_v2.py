@@ -1549,3 +1549,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Pulse demo seed 2026-06-24: metadata from nutanix/nutanix.ansible PR #875
