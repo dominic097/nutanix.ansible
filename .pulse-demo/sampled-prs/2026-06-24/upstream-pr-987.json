@@ -1,0 +1,104 @@
+{
+  "author": {
+    "id": "U_kgDOCIb_bA",
+    "is_bot": false,
+    "login": "abhinavbansal29",
+    "name": "Abhinav Bansal"
+  },
+  "baseRefName": "release/2.6.0",
+  "body": "## Summary\n- Add `ntnx_vm_startup_policy_v2` CRUD module (create, update, delete) with idempotency and check_mode support\n- Add `ntnx_vm_startup_policies_info_v2` info module (get by ext_id, list with pagination)\n- Add helper functions and API client for VmStartupPoliciesApi in vmm module_utils\n- Register new modules in meta/runtime.yml action groups\n- Include examples and integration tests covering all operations\n\n## Test plan\n- [x] Integration tests pass (32 tasks, 0 failures)\n- [x] Example playbook runs successfully (23 tasks, 0 failures)\n- [x] black, isort, flake8, ansible-lint pass\n- [x] Check mode tests for create, update, delete\n- [x] Idempotency test (update with same values skips)\n- [x] Negative tests (non-existent policy, missing required params)\n\n\nMade with [Cursor](https://cursor.com)",
+  "createdAt": "2026-05-18T13:05:48Z",
+  "files": [
+    {
+      "additions": 98,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "examples/vm_startup_policies_v2/vm_startup_policies_v2.yml"
+    },
+    {
+      "additions": 2,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "meta/runtime.yml"
+    },
+    {
+      "additions": 1,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/constants.py"
+    },
+    {
+      "additions": 12,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/vmm/api_client.py"
+    },
+    {
+      "additions": 20,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/vmm/helpers.py"
+    },
+    {
+      "additions": 246,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_vm_startup_policies_info_v2.py"
+    },
+    {
+      "additions": 585,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_vm_startup_policy_v2.py"
+    },
+    {
+      "additions": 1,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_startup_policies_v2/aliases"
+    },
+    {
+      "additions": 2,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_startup_policies_v2/meta/main.yml"
+    },
+    {
+      "additions": 14,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_startup_policies_v2/tasks/main.yml"
+    },
+    {
+      "additions": 744,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_vm_startup_policies_v2/tasks/vm_startup_policies.yml"
+    }
+  ],
+  "headRefName": "task/code-gen-r-89feefb4e4fd-virtual_machine_management-VmStartupPolicy",
+  "labels": [
+    {
+      "color": "ededed",
+      "description": "",
+      "id": "LA_kwDOGLgQ4M7ffoTh",
+      "name": "\ud83d\udc0d python"
+    },
+    {
+      "color": "781b5a",
+      "description": "",
+      "id": "LA_kwDOGLgQ4M8AAAACRcuakQ",
+      "name": "v2.6.0"
+    },
+    {
+      "color": "8b5b2b",
+      "description": "",
+      "id": "LA_kwDOGLgQ4M8AAAACj9M14Q",
+      "name": "Pending_Review"
+    }
+  ],
+  "number": 987,
+  "title": "code-gen(virtual_machine_management/VmStartupPolicy): ansible v2",
+  "updatedAt": "2026-06-02T12:51:07Z",
+  "url": "https://github.com/nutanix/nutanix.ansible/pull/987"
+}
