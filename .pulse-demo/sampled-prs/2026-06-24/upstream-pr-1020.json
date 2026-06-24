@@ -1,0 +1,92 @@
+{
+  "author": {
+    "id": "U_kgDOCfba9g",
+    "is_bot": false,
+    "login": "george-ghawali",
+    "name": ""
+  },
+  "baseRefName": "release/2.6.0",
+  "body": "",
+  "createdAt": "2026-06-24T08:29:35Z",
+  "files": [
+    {
+      "additions": 77,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "examples/networks_v2/network_controllers_v2.yml"
+    },
+    {
+      "additions": 2,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "meta/runtime.yml"
+    },
+    {
+      "additions": 1,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/constants.py"
+    },
+    {
+      "additions": 12,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/network/api_client.py"
+    },
+    {
+      "additions": 20,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/network/helpers.py"
+    },
+    {
+      "additions": 480,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_network_controller_v2.py"
+    },
+    {
+      "additions": 213,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/modules/ntnx_network_controllers_info_v2.py"
+    },
+    {
+      "additions": 1,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_network_controllers_v2/aliases"
+    },
+    {
+      "additions": 2,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_network_controllers_v2/meta/main.yml"
+    },
+    {
+      "additions": 14,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_network_controllers_v2/tasks/main.yml"
+    },
+    {
+      "additions": 270,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_network_controllers_v2/tasks/network_controllers.yml"
+    }
+  ],
+  "headRefName": "feat/issue#1014",
+  "labels": [
+    {
+      "color": "ededed",
+      "description": "",
+      "id": "LA_kwDOGLgQ4M7ffoTh",
+      "name": "\ud83d\udc0d python"
+    }
+  ],
+  "number": 1020,
+  "title": "Dev, Examples, and Tests for enabling Flow",
+  "updatedAt": "2026-06-24T08:29:47Z",
+  "url": "https://github.com/nutanix/nutanix.ansible/pull/1020"
+}
