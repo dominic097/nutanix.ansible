@@ -1,0 +1,80 @@
+{
+  "author": {
+    "id": "U_kgDOCfba9g",
+    "is_bot": false,
+    "login": "george-ghawali",
+    "name": ""
+  },
+  "baseRefName": "release/2.6.0",
+  "body": "## Summary\r\n- Introduce and expand the `nutanix.ncp.ntnx_ext_id` lookup so customers can pass human-readable values (for example `name`, `displayName`, `username`, `key`) and resolve them to `ext_id` at runtime.\r\n- Customers can use it directly in playbooks with credentials from arguments or environment variables.\r\n\r\n## Usage\r\n- Resolve by default resource attribute:\r\n  - `{{ lookup('nutanix.ncp.ntnx_ext_id', 'my-cluster', resource='cluster') }}`\r\n- Resolve multiple values in one call:\r\n  - `{{ query('nutanix.ncp.ntnx_ext_id', 'vm1', 'vm2', resource='vm') }}`\r\n- Override the attribute used for equality matching:\r\n  - `{{ lookup('nutanix.ncp.ntnx_ext_id', 'alice@example.com', resource='user', filter_attribute='username') }}`\r\n- Use raw OData filter when finer control is needed (no positional terms required):\r\n  - `{{ lookup('nutanix.ncp.ntnx_ext_id', resource='subnet', filter=\\\"name eq 'vlan-100' and virtualSwitchReference eq '<vs_uuid>'\\\") }}`\r\n- Control behavior for ambiguous or missing matches:\r\n  - `fail_on_multiple=false` returns all matching `ext_id`s\r\n  - `fail_on_missing=false` returns `None` for missing entries\r\n\r\n## Test\r\n- `black`, `isort`, and `flake8` pass for updated Python files.\r\n- YAML parsing checks pass for updated integration task files.\r\n- Integration tasks cover term mode, explicit `filter_attribute`, and raw `filter` usage paths.\r\n",
+  "createdAt": "2026-06-04T09:24:43Z",
+  "files": [
+    {
+      "additions": 593,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "plugins/lookup/ntnx_ext_id.py"
+    },
+    {
+      "additions": 12,
+      "changeType": "MODIFIED",
+      "deletions": 0,
+      "path": "plugins/module_utils/v4/prism/pc_api_client.py"
+    },
+    {
+      "additions": 1,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_ext_id_lookup_v2/aliases"
+    },
+    {
+      "additions": 2,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_ext_id_lookup_v2/meta/main.yml"
+    },
+    {
+      "additions": 457,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_ext_id_lookup_v2/tasks/lookup_ext_id.yml"
+    },
+    {
+      "additions": 18,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_ext_id_lookup_v2/tasks/main.yml"
+    },
+    {
+      "additions": 81,
+      "changeType": "ADDED",
+      "deletions": 0,
+      "path": "tests/integration/targets/ntnx_ext_id_lookup_v2/tasks/resolve_and_assert.yml"
+    }
+  ],
+  "headRefName": "feat/issue#1001",
+  "labels": [
+    {
+      "color": "ededed",
+      "description": "",
+      "id": "LA_kwDOGLgQ4M7ffoTh",
+      "name": "\ud83d\udc0d python"
+    },
+    {
+      "color": "781b5a",
+      "description": "",
+      "id": "LA_kwDOGLgQ4M8AAAACRcuakQ",
+      "name": "v2.6.0"
+    },
+    {
+      "color": "8b5b2b",
+      "description": "",
+      "id": "LA_kwDOGLgQ4M8AAAACj9M14Q",
+      "name": "Pending_Review"
+    }
+  ],
+  "number": 1002,
+  "title": "Develop ansible lookup plugin for ext_id resolution",
+  "updatedAt": "2026-06-04T12:13:51Z",
+  "url": "https://github.com/nutanix/nutanix.ansible/pull/1002"
+}
