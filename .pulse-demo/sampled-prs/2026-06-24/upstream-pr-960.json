@@ -6,7 +6,7 @@
     "name": ""
   },
   "baseRefName": "release/2.6.0",
-  "body": "# Pulse Demo Metadata Seed\r\nThis change seeds the Pulse demo dataset with a snapshot for upstream PR #960 and records the corresponding demo marker in `meta/runtime.yml`.\r\n\r\n## Scope\r\n\r\n- Adds `.pulse-demo/sampled-prs/2026-06-24/upstream-pr-960.json`\r\n- Updates `meta/runtime.yml` with a Pulse demo seed comment\r\n\r\n## Notes\r\n\r\n- This branch does not include the cluster protection or recovery module implementation referenced by the upstream PR snapshot.\r\n- No example playbooks, module_utils changes, or integration tests are introduced here beyond the metadata seed itself.\r\n",
+  "body": "# Pulse Demo Metadata Seed\r\nThis change seeds the Pulse demo dataset with a snapshot for upstream PR #960.\r\n\r\n## Scope\r\n\r\n- Adds `.pulse-demo/sampled-prs/2026-06-24/upstream-pr-960.json`\r\n\r\n## Notes\r\n\r\n- This branch does not include the cluster protection or recovery module implementation referenced by the upstream PR snapshot.\r\n- No example playbooks, module_utils changes, or integration tests are introduced here beyond the metadata seed itself.\r\n",
   "createdAt": "2026-04-22T13:16:20Z",
   "files": [
     {
@@ -14,12 +14,6 @@
       "changeType": "ADDED",
       "deletions": 0,
       "path": ".pulse-demo/sampled-prs/2026-06-24/upstream-pr-960.json"
-    },
-    {
-      "additions": 1,
-      "changeType": "MODIFIED",
-      "deletions": 0,
-      "path": "meta/runtime.yml"
     }
   ],
   "headRefName": "feat/cluster-recovery-plan-2.6.0",
