@@ -6,86 +6,20 @@
     "name": ""
   },
   "baseRefName": "release/2.6.0",
-  "body": "# Cluster Protection and Recovery Modules\r\nAdds Ansible modules for managing cluster disaster-recovery (DR) protection and recovery on Nutanix clusters using Prism Central v4 APIs.\r\n\r\n## New Modules\r\n\r\n| Module | Description |\r\n|--------|-------------|\r\n| `ntnx_clusters_protection_v2` | Protect or unprotect a cluster with `LOCAL` or `LTSS` target, configurable RPO and local snapshot retention |\r\n| `ntnx_clusters_protection_info_v2` | Fetch cluster protection state\r\n| `ntnx_clusters_recovery_v2` | Initialize and finalize cluster recovery (create recovery plan against a destination cluster and commit failover) via a single `operation` parameter |\r\n| `ntnx_clusters_recovery_info_v2` | Fetch cluster recovery state and destination cluster details |\r\n\r\n## Features\r\n\r\n- **Cluster Protection**: Protect/unprotect with `protection_target` (`LOCAL`, `LTSS`), `protection_rpo_minutes` (60\u2013360), `local_snapshot_retention_policy` (2\u20134), scoped by cluster `ext_id`\r\n- **Cluster Recovery**: Two-phase workflow via `operation` \u2014 `initialize` creates a recovery plan on `destination_cluster_ext_id`, `finalize` commits the failover\r\n- **State transitions**: `UNPROTECTED` \u2192 `PROTECTED` \u2192 `RECOVERY_PLAN_CREATED` exposed through the info modules for polling and assertions\r\n\r\n## Examples\r\n\r\n- `examples/cluster_management_v2/clusters_protection_and_recovery_v2.yml`\r\n\r\n## Integration Tests\r\n\r\n- `tests/integration/targets/ntnx_clusters_protection_and_recovery_v2/` \u2014 end-to-end DR flow: recovery plan initialize/finalize against a dynamically created destination cluster, info-module polling for state transitions, and negative tests.\r\n",
+  "body": "# Pulse Demo Metadata Seed\r\nThis change seeds the Pulse demo dataset with a snapshot for upstream PR #960 and records the corresponding demo marker in `meta/runtime.yml`.\r\n\r\n## Scope\r\n\r\n- Adds `.pulse-demo/sampled-prs/2026-06-24/upstream-pr-960.json`\r\n- Updates `meta/runtime.yml` with a Pulse demo seed comment\r\n\r\n## Notes\r\n\r\n- This branch does not include the cluster protection or recovery module implementation referenced by the upstream PR snapshot.\r\n- No example playbooks, module_utils changes, or integration tests are introduced here beyond the metadata seed itself.\r\n",
   "createdAt": "2026-04-22T13:16:20Z",
   "files": [
     {
-      "additions": 71,
+      "additions": 109,
       "changeType": "ADDED",
       "deletions": 0,
-      "path": "examples/cluster_management_v2/clusters_protection_and_recovery_v2.yml"
-    },
-    {
-      "additions": 4,
-      "changeType": "MODIFIED",
-      "deletions": 0,
-      "path": "meta/runtime.yml"
-    },
-    {
-      "additions": 14,
-      "changeType": "MODIFIED",
-      "deletions": 0,
-      "path": "plugins/module_utils/v4/clusters_mgmt/api_client.py"
-    },
-    {
-      "additions": 40,
-      "changeType": "MODIFIED",
-      "deletions": 0,
-      "path": "plugins/module_utils/v4/clusters_mgmt/helpers.py"
-    },
-    {
-      "additions": 43,
-      "changeType": "ADDED",
-      "deletions": 0,
-      "path": "plugins/module_utils/v4/clusters_mgmt/spec/cluster_protection.py"
-    },
-    {
-      "additions": 150,
-      "changeType": "ADDED",
-      "deletions": 0,
-      "path": "plugins/modules/ntnx_clusters_protection_info_v2.py"
-    },
-    {
-      "additions": 321,
-      "changeType": "ADDED",
-      "deletions": 0,
-      "path": "plugins/modules/ntnx_clusters_protection_v2.py"
-    },
-    {
-      "additions": 218,
-      "changeType": "ADDED",
-      "deletions": 0,
-      "path": "plugins/modules/ntnx_clusters_recovery_info_v2.py"
-    },
-    {
-      "additions": 300,
-      "changeType": "ADDED",
-      "deletions": 0,
-      "path": "plugins/modules/ntnx_clusters_recovery_v2.py"
+      "path": ".pulse-demo/sampled-prs/2026-06-24/upstream-pr-960.json"
     },
     {
       "additions": 1,
-      "changeType": "ADDED",
+      "changeType": "MODIFIED",
       "deletions": 0,
-      "path": "tests/integration/targets/ntnx_clusters_protection_and_recovery_v2/aliases"
-    },
-    {
-      "additions": 3,
-      "changeType": "ADDED",
-      "deletions": 0,
-      "path": "tests/integration/targets/ntnx_clusters_protection_and_recovery_v2/meta/main.yml"
-    },
-    {
-      "additions": 850,
-      "changeType": "ADDED",
-      "deletions": 0,
-      "path": "tests/integration/targets/ntnx_clusters_protection_and_recovery_v2/tasks/cluster_protection_and_recovery.yml"
-    },
-    {
-      "additions": 14,
-      "changeType": "ADDED",
-      "deletions": 0,
-      "path": "tests/integration/targets/ntnx_clusters_protection_and_recovery_v2/tasks/main.yml"
+      "path": "meta/runtime.yml"
     }
   ],
   "headRefName": "feat/cluster-recovery-plan-2.6.0",
@@ -104,7 +38,7 @@
     }
   ],
   "number": 960,
-  "title": "Cluster Recovery Plan Dev, Tests and Examples with Documentation V4 module",
+  "title": "Seed Pulse demo metadata for upstream PR #960",
   "updatedAt": "2026-05-13T07:54:56Z",
   "url": "https://github.com/nutanix/nutanix.ansible/pull/960"
 }
