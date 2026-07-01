@@ -10,34 +10,10 @@
   "createdAt": "2025-09-23T06:14:19Z",
   "files": [
     {
-      "additions": 58,
-      "changeType": "ADDED",
+      "additions": 1,
+      "changeType": "MODIFIED",
       "deletions": 0,
       "path": "plugins/module_utils/v4/licensing/api_client.py"
-    },
-    {
-      "additions": 28,
-      "changeType": "ADDED",
-      "deletions": 0,
-      "path": "plugins/module_utils/v4/licensing/helpers.py"
-    },
-    {
-      "additions": 183,
-      "changeType": "ADDED",
-      "deletions": 0,
-      "path": "plugins/modules/ntnx_license_keys_assign_cluster_v2.py"
-    },
-    {
-      "additions": 255,
-      "changeType": "ADDED",
-      "deletions": 0,
-      "path": "plugins/modules/ntnx_licensing_key_v2.py"
-    },
-    {
-      "additions": 120,
-      "changeType": "ADDED",
-      "deletions": 0,
-      "path": "plugins/modules/ntnx_licensing_keys_info_v2.py"
     }
   ],
   "headRefName": "feat/license-keys-v4",
@@ -62,7 +38,7 @@
     }
   ],
   "number": 761,
-  "title": "Dev, Tests, Docs and Examples for license keys under Licensing namespace v4",
+  "title": "Pulse demo seed metadata for upstream Licensing v4 PR #761",
   "updatedAt": "2025-12-17T12:02:52Z",
   "url": "https://github.com/nutanix/nutanix.ansible/pull/761"
 }
