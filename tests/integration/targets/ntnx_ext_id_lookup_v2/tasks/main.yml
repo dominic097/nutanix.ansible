@@ -1,0 +1,3 @@
+---
+- name: Import ext_id lookup integration tasks
+  ansible.builtin.import_tasks: lookup_ext_id.yml

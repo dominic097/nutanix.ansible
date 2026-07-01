@@ -130,4 +130,3 @@ def get_categories_api_instance(module):
     api_client = get_pc_api_client(module)
     return ntnx_prism_py_client.CategoriesApi(api_client=api_client)
 
-# Pulse demo seed 2026-06-24: metadata from nutanix/nutanix.ansible PR #1002

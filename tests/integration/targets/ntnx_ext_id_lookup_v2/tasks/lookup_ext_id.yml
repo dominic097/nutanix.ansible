@@ -1,0 +1,52 @@
+---
+- name: Skip ext_id lookup integration tests when fixtures are not defined
+  ansible.builtin.debug:
+    msg: "Set ntnx_ext_id_lookup_fixture to run ext_id lookup integration coverage"
+  when: ntnx_ext_id_lookup_fixture is not defined
+
+- name: Run ext_id lookup integration scenarios
+  when: ntnx_ext_id_lookup_fixture is defined
+  block:
+    - name: Resolve cluster ext_id by default name attribute
+      ansible.builtin.set_fact:
+        resolved_cluster_ext_id: "{{ lookup('nutanix.ncp.ntnx_ext_id', ntnx_ext_id_lookup_fixture.cluster.name, resource='cluster') }}"
+
+    - name: Assert cluster ext_id lookup result
+      ansible.builtin.assert:
+        that:
+          - resolved_cluster_ext_id == ntnx_ext_id_lookup_fixture.cluster.ext_id
+        fail_msg: "Failed to resolve cluster ext_id using default lookup behavior"
+        success_msg: "Resolved cluster ext_id using default lookup behavior"
+
+    - name: Resolve user ext_id with explicit filter attribute
+      ansible.builtin.set_fact:
+        resolved_user_ext_id: "{{ lookup('nutanix.ncp.ntnx_ext_id', ntnx_ext_id_lookup_fixture.user.username, resource='user', filter_attribute='username') }}"
+
+    - name: Assert user ext_id lookup result
+      ansible.builtin.assert:
+        that:
+          - resolved_user_ext_id == ntnx_ext_id_lookup_fixture.user.ext_id
+        fail_msg: "Failed to resolve user ext_id using filter_attribute"
+        success_msg: "Resolved user ext_id using filter_attribute"
+
+    - name: Resolve subnet ext_id with raw OData filter
+      ansible.builtin.set_fact:
+        resolved_subnet_ext_id: "{{ lookup('nutanix.ncp.ntnx_ext_id', resource='subnet', filter=ntnx_ext_id_lookup_fixture.subnet.filter) }}"
+
+    - name: Assert subnet ext_id lookup result
+      ansible.builtin.assert:
+        that:
+          - resolved_subnet_ext_id == ntnx_ext_id_lookup_fixture.subnet.ext_id
+        fail_msg: "Failed to resolve subnet ext_id using raw filter"
+        success_msg: "Resolved subnet ext_id using raw filter"
+
+    - name: Resolve multiple VM ext_ids in one call
+      ansible.builtin.set_fact:
+        resolved_vm_ext_ids: "{{ query('nutanix.ncp.ntnx_ext_id', ntnx_ext_id_lookup_fixture.vms[0].name, ntnx_ext_id_lookup_fixture.vms[1].name, resource='vm') }}"
+
+    - name: Assert VM ext_id lookup results
+      ansible.builtin.assert:
+        that:
+          - resolved_vm_ext_ids == [ntnx_ext_id_lookup_fixture.vms[0].ext_id, ntnx_ext_id_lookup_fixture.vms[1].ext_id]
+        fail_msg: "Failed to resolve multiple VM ext_ids"
+        success_msg: "Resolved multiple VM ext_ids in one call"
